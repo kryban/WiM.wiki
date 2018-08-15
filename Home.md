@@ -1,4 +1,4 @@
-# Welcome to the WiM wiki
+### Welcome to the WiM wiki
 
 WiM means: Workitem Manager.
 
